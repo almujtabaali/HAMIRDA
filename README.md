@@ -1,4 +1,5 @@
 # HAMIRDA
+<img width="1340" height="698" alt="image" src="https://github.com/user-attachments/assets/dda767f7-e7d7-4327-900d-d99c8a43d214" />
 
 **Terminal-native reconnaissance and attack-surface intelligence for authorized security assessments.**
 
