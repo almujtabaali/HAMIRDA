@@ -3,7 +3,7 @@
 
 **Terminal-native reconnaissance and attack-surface intelligence for authorized security assessments.**
 
-HAMIRDA is a Python/Textual command-line workspace for collecting, organizing, and comparing reconnaissance observations. It combines a focused terminal interface with a task view, local reports, a local scope-change baseline, and an optional OpenCode MCP bridge.
+HAMIRDA is a Python/Textual command-line workspace for collecting, organizing, and comparing reconnaissance observations. It combines a focused terminal interface with a task view, local reports, a local scope-change baseline, and an optional OpenCode MCP bridge
 
 > **Authorization required:** Use HAMIRDA only for domains and systems you own or have explicit permission to assess.
 
