@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "hamirda": {
+        "type": "local",
+        "command": ["python", "hamirda_mcp.py"],
+        "timeout": 30000
+      }
+    }
+  }
+}
