@@ -50,12 +50,12 @@ The comparison is observational: a missing host or port does not by itself prove
 - Internet connectivity for external intelligence sources and network checks
 - Dependencies listed in `requirements.txt`
 
-## Install on Arch Linux
+## Install on Linux
 
 ```bash
 sudo pacman -S --needed python python-pip
 
-git clone https://github.com/YOUR-USERNAME/HAMIRDA.git
+git clone https://github.com/almujtabaali/HAMIRDA.git
 cd HAMIRDA
 
 python -m venv .venv
